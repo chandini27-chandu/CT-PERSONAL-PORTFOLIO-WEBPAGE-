@@ -40,3 +40,18 @@ This project demonstrates practical front-end web development skills by combinin
 * Visual Studio Code
 * Live Server
 * Git & GitHub
+
+## OUTPUTS:
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/9ca845e8-ba1d-4fcc-ad9b-177e877e7435" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/fc377b55-bae0-4059-a483-ccf88c543b46" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/3c9f0230-aa93-43d0-a2ba-16db1b43b565" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/8352c8d1-ee67-4fc8-baa6-9fb2dfdd213a" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/0c444d56-fdce-49b6-b03b-52aa0b2e5a3e" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/5365152f-0b8d-4d0f-b9d9-b57c86262396" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/a41d573d-43d8-44e3-9c72-ab87d78ef3a5" />
